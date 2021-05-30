@@ -4,7 +4,7 @@
 
 - Miembros del equipo que se saltan reuniones o son difíciles de localizar
 - Dejar las tareas grupales para último momento.
-- Elimina cualquier situación que incite la microgestión.
+- Evitar realizar el trabajo de otros en el equipo cuando ya se tiene definido el trabajo propio de la persona.
 
 2. Add:
 
