@@ -4,7 +4,7 @@
 
 [Inventario y resultados de pruebas exploratorias manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/j_monterov_uniandes_edu_co/ES1fl5mzP0FPkk1xGvkg2CwBaP9jorG8GsVtSCY4dJtezA?e=Roqb7D)
 
-Escenarios Primera Semana
+[Escenarios Primera Semana](https://github.com/jmonterovalverdeMISO/MISO4103EntregaFinal/wiki/Escenario-de-Pruebas)
 
 [Retrospectiva](https://github.com/jmonterovalverdeMISO/MISO4103EntregaFinal/wiki/Retrospectiva)
 
