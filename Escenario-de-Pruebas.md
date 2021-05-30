@@ -1,8 +1,18 @@
 ## Lista de Escenarios
 
-|Número Escenario| Funcionalidad| Cantidad de escenario| Oráculo| Tipo de Datos| Herramienta|Errores encontrados|
-|-------|-------|---------|------|--------|--------|-----|
+### Entrega Primer Semana
 
+|Número Escenario| Funcionalidad| Título| Oráculo| Tipo de Datos| Herramienta|Errores encontrados|
+|-------|-------|---------|------|--------|--------|-----|
+|AE-01|Crear Posts| Crear post solo con texto y dejarlo como borrador|Como usuario, debo poder crear una página solo con texto plano (no HTML) y deberá quedar guardado como borrador (draft) para poder editarlo más adelante.||||
+|AE-02|Crear Posts|Crear post solo con texto y publicarlo inmediatamente |Como usuario, debo poder crear una página solo con texto plano (no HTML) y debo poder publicarlo inmediatamente para que quede disponible para todos los usuarios.||||
+|AE-03|Crear Posts|Crear post solo con el bookmark a una página web y dejarlo como borrador|Como usuario, debo poder crear una página con un bookmark a una página web y deberá quedar guardado como borrador (draft) para poder editarlo más adelante.||||
+|AE-04|Crear Posts| Crear post solo con texto, ingresando directamente desde una opción en el menú general, y dejarlo calendarizado para que sea publicado en una fecha futura|Como usuario, debo poder crear una página con un texto plano (No HTML) y seleccionar una fecha futura en la cual el post sea publicado a los usuarios del sitio.||||
+|AE-05|Crear Posts| Crear un post que solo contenga un título y un tag, para guardarlo como borrador (draft)| Como usuario debo poder crear un post solo con el título y un tag y guardarlo como borrador para poder buscarlo más tarde de forma fácil y completar el resto del contenido||||
+|AE-06|Crear Página|Crear una página exitosamente y guardarla en modo borrador | Como usuario, debo poder publicar una página exitosamente al llenar los campos solicitados para subir contenido en modo borrador. ||||
+|AE-07|Crear Página|Crear y publicar una página sin inconvenientes | Como usuario, debo poder crear y publicar una página inmediatamente ||||
+|AE-08|Crear Página|Crear y calendarizar la publicación de una página | Como usuario, debo poder crear y programar la publicación de una página en una fecha futura||||
+|AE-09|Crear Página|Borrar una página exitosamente |Como usuario, debo poder borrar una página sin inconvenientes para evitar tener en la aplicación contenido no necesario.||||
 
 
 
