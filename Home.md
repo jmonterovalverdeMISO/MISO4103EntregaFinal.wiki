@@ -6,7 +6,7 @@
 
 [Escenarios Primera Semana](https://github.com/jmonterovalverdeMISO/MISO4103EntregaFinal/wiki/Escenario-de-Pruebas)
 
-[Video Presentando estrategia y resultados]()
+[Video Presentando estrategia y resultados](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EXHi0ratyAtNoWydf2sCgbwBn23mM1j1YyJ2-XpBDOBh_w?e=fcYJfp)
 
 [Retrospectiva](https://github.com/jmonterovalverdeMISO/MISO4103EntregaFinal/wiki/Retrospectiva)
 
