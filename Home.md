@@ -6,6 +6,8 @@
 
 [Escenarios Primera Semana](https://github.com/jmonterovalverdeMISO/MISO4103EntregaFinal/wiki/Escenario-de-Pruebas)
 
+[Video Presentando estrategia y resultados]()
+
 [Retrospectiva](https://github.com/jmonterovalverdeMISO/MISO4103EntregaFinal/wiki/Retrospectiva)
 
 
